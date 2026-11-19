@@ -1,0 +1,1 @@
+Intave is created by Jpx3 and the [Intave contributors](https://github.com/intave/intave) · Fork maintained by BlockStorm · Source-available under the [PolyForm Perimeter License 1.0.0](https://github.com/BlockStormHU/mc-intave-fork/blob/master/LICENSE.md) · [BlockStormHU/mc-intave-fork](https://github.com/BlockStormHU/mc-intave-fork)
