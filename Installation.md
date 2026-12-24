@@ -39,7 +39,7 @@ yourself.
    GitHub deletes these after 7 days, and you need to be logged in to GitHub to download them.
 
 Do **not** use the downloads from upstream's README (Auto Loader, Nightly Build, Modrinth) if you want this fork.
-Those are upstream's builds, and they do not contain this fork's changes. They are fine if you want plain upstream
+Those are upstream's builds, and they are not built from this fork (which has no changes of its own at present). They are fine if you want plain upstream
 Intave.
 
 ### Which jar?

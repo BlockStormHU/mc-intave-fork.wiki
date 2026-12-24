@@ -1,5 +1,8 @@
 # Fork Changes
 
+> **Not current.** `master` was brought back to upstream on 2026-12-17 and carries none of the changes below. The page is
+> kept as a record of the patches the fork had before.
+
 This fork is upstream [intave/intave](https://github.com/intave/intave) `master` at commit
 [`4f18a06`](https://github.com/intave/intave/commit/4f18a06dce4066fa433d44cdd637472a928a73b0), plus the changes below.
 No upstream feature has been removed. To see the full diff:

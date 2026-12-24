@@ -78,7 +78,7 @@ thresholds:
 - `$kick$` and `$ban$` stand for your `kick-commands` and `ban-commands`.
 - Upstream's comments mark which checks are safe to ban on (for example `AttackRaytrace` reach) and which are not
   (`DO NOT BAN` on physics, click patterns and inventory checks).
-- On Folia, this fork runs threshold commands on the global region thread. Upstream runs them on the player's region
+- On Folia, the fork ran threshold commands on the global region thread until 2026-12-17. Upstream runs them on the player's region
   thread, where Folia refuses to run them.
 
 ### Heuristics
@@ -88,6 +88,8 @@ it running (combat nerfs still apply), but it adds no VL. By default, the Heuris
 kicks at 50.
 
 ### Heuristics added by this fork
+
+> **Not current:** `master` has been at upstream's code since 2026-12-17 and does not contain these heuristics.
 
 | Key | Default VL | Detects | Runs for |
 |---|---|---|---|
